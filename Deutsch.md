@@ -1,4 +1,4 @@
-# Overview 
+# AI for Carcassonne
 
 [English](README.md), [Deutsch](README.de.md)
 
