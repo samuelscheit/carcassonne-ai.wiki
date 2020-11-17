@@ -1,6 +1,6 @@
-# Overview
-
 [[English|AI for Carcassonne]], [[Deutsch|KI für Carcassonne]]
+
+# Overview
 
 This project was created as part of my school's AI W seminar and is an artificial intelligence for the game Carcassonne.
 
