@@ -1,6 +1,6 @@
-# AI for Carcassonne
+# Overview
 
-[English](README.md), [Deutsch](README.de.md)
+[English](AI for Carcassonne), [Deutsch](KI für Carcassonne)
 
 This project was created as part of my school's AI W seminar and is an artificial intelligence for the game Carcassonne.
 
