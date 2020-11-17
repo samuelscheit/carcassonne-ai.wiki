@@ -1,4 +1,4 @@
-[[English|AI for Carcassonne]] [[Deutsch|KI für Carcassonne]]
+[[English|AI for Carcassonne]], [[Deutsch|KI für Carcassonne]]
 
 Dieses Projekt ist im Rahmen des KI W-Seminar meiner Schule entstanden und ist ein künstliche Intelligenz für das Spiel Carcassonne.
 
